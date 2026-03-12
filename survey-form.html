@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <form id="survey-form"action="">
+    <h1 id="title" title="title">freeCodeCamp Survey Form</h1>
+    <br>
+    <p id="description">
+      Thank you for taking the time to help us improve the platform
+      <br>
+    </p>
+    <div>
+      <label id="name-label">Name</label >
+      <input id="name" type="text" required placeholder="Enter your name">
+    </div>
+      <div>
+        <label id="email-label">Email</label >
+      <input id="email" type="email" required placeholder="Enter your email">
+    </div>
+      <div>
+      <label id="number-label">Age</label >
+      <input id="number" min="0" max="120" type="number" placeholder="Age">
+    </div>
+    <br>
+    <div>
+      <span>Which option best describes your current role?</span>
+      <select name="role" id="dropdown">
+        <option value="">Select an option</option>
+        <option value="student">Student</option>
+        <option value="full-time-job">Full-time job</option>
+        <option value="full-time-learner">Full-time learner</option>
+        <option value="prefer-not-to-say">Prefer not to say</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+    <br>
+    <div>
+      <span>Would you recommend freeCodeCamp to a friend?</span>
+      <br>
+    <input type="radio" id="Definitely" name="recommend" value="Definitely" checked />
+    <label for="Definitely">Definitely</label>
+    <input type="radio" id="Maybe" name="recommend" value="Maybe" />
+    <label for="Maybe">Maybe</label>
+    <input type="radio" id="Not sure" name="recommend" value="Not sure" />
+    <label for="Not sure">Not sure</label>
+    </div>
+    <br>
+    <div>
+      <span>What you most like in the world?</span>
+      <br>
+       <input type="checkbox" id="nature" name="nature" value="nature"/>
+    <label for="nature" >Nature</label>
+       <input type="checkbox" id="water" name="water" value="water"/>
+    <label for="water">Water</label>
+       <input type="checkbox" id="air" name="air" value="air"/>
+    <label for="air">Air</label>
+       <input type="checkbox" id="animals" name="animals" value="animals"/>
+    <label for="animals">Animals</label>
+       <input type="checkbox" id="people" name="people" value="people"/>
+    <label for="people">People</label>
+   <input type="checkbox" id="food" name="food" value="food"/>
+    <label for="food">Food</label>
+       <input type="checkbox" id="art" name="art" value="art"/>
+    <label for="art">Art</label>
+       <input type="checkbox" id="pray" name="pray" value="pray"/>
+    <label for="pray">Pray</label>
+       <input type="checkbox" id="medidating" name="medidating" value="medidating"  />
+    <label for="medidating">Meditating</label>
+    </div>
+    <br>
+    <div>
+      <span>Are you enjoying this form?</span>
+      <br>
+      <textarea name="enjoyment" id="enjoy" placeholder="Tell us more!"></textarea>
+    </div>
+    <br>
+    <button type="submit" id="submit">Submit</button>
+    </form>
+  </body>
+</html>
